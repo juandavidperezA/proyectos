@@ -1,0 +1,20 @@
+/*quita el circulo de darle click*/
+input[type="radio"]{
+    display: none;
+}
+/*quita el contenido*/ 
+.panel1, .panel2, .panel3{
+    display: none;
+}
+/*si el boton  tab1 esta oprimido que muestre su contenido*/
+#tab1:checked~.panel1{
+    display: block;
+}
+/*si el boton  tab2 esta oprimido que muestre su contenido*/
+#tab2:checked~.panel2{
+    display: block;
+}
+/*si el boton  tab3 esta oprimido que muestre su contenido*/
+#tab3:checked~.panel3{
+    display: block;
+}

@@ -1,0 +1,56 @@
+table{
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td{
+    border: 2px solid black;
+    padding: 10px;
+    text-align: start;
+    
+}
+
+th{
+    background-color: rgb(219, 219, 219);
+    color: black;
+}
+
+/*aqui se usa empty y beffore en tablas*/
+td:empty{
+    background-color: #ddd;
+    text-align: center;
+}
+
+td:empty::before{
+    content: "N/A";
+}
+
+/*aqui se usa has() para detectar una fila con la class error*/
+tr:has(.error){
+    background-color: #ffd6d6;
+}
+/*aqui se pone detalles al texto con la etiqueta error*/
+.error{
+    color: red;
+    font-weight: bold;
+}
+
+/*aqui se edita las columnas contando desde uno (1)*/
+/*columna 1 con negrita*/
+td:nth-of-type(1){
+    font-weight: bold;   
+}
+/*columna 2 centrada*/
+td:nth-of-type(2){
+    text-align: center;   
+}
+/*agragandole color al texto de la columna 3*/
+td:nth-of-type(3){
+    color: blue;
+}
+/*reubicando los precios columna 4*/
+td:nth-of-type(4){
+    text-align: right;
+}

@@ -1,0 +1,35 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 40px;
+}
+
+.factura{
+    list-style: none;
+}
+
+.factura li{
+    padding: 15px;
+    font-size: 20px;
+}
+
+
+.factura li:nth-child(odd){
+    background: #e2e2e2;
+}
+
+.factura li:nth-child(even){
+    background: #934646;
+}
+
+.factura li::before{
+    content: "✔ $ ";
+    color: green;
+}
+
+.factura li:first-child{
+    border-radius: 10px 10px 0 0;
+}
+.factura li:last-child{
+    border-radius: 0 0 10px 10px;
+}

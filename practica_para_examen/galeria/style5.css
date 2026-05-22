@@ -1,0 +1,75 @@
+/*hace que se acomoden las cartas dependiendo del tama;o de la pantalla sin salirse de un limite*/
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    grid-auto-flow: dense;
+}
+
+/*decoracion de la cartas*/
+.card{
+    background-color: grey;
+    padding: 20px;
+    border-radius: 15px;
+    font-size: 20px;
+    text-align: center;
+    color: gold;
+    height: 280px;
+}
+/*organizar las medidas de las imagenes */
+.card img{
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: contain;
+    border-radius:10px ;
+    border: 1px solid black;
+    background-color: rgb(221, 219, 219);
+}
+
+
+
+
+
+/*agregado mio con botones*/
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.botones{
+    display: flex;
+    gap: 45px;
+    margin-top: 15px;
+    justify-content: center;
+}
+
+.botones button{
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+/**que solo el primer boton tenga ese color */
+.botones button:first-child{
+    background-color: yellow;
+    color: black;
+    transition: transform 0.3s;
+}
+/**que solo el segundo boton tenga ese color */
+.botones button:last-child{
+    background-color: yellowgreen;
+    color: black;
+    transition: transform 0.3s;
+}
+
+.botones button:first-child:hover{
+    background-color: #e1e158;
+    transform: scale(1.1);
+}
+
+.botones button:last-child:hover{
+    background-color: rgb(171, 218, 76);
+    transform: scale(1.1);
+}
+h3{
+    margin-top: 5px;
+}
